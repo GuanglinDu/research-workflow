@@ -13,3 +13,7 @@ dist/
 .env.development.local
 .env.test.local
 .env.production.local
+
+.serena/cache/
+.serena/project.local.yml
+
