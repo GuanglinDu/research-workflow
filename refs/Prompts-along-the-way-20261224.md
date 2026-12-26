@@ -4,6 +4,6 @@
 
 /wayfinder I would like to extend my existing video app that we're in right now...
 
-/wayfinder I would like to adapt Matt Pocock's AI coding skills, which is availabe at D:\AI\Mat-Pocock-skills, to my scientific research. I've got some rough howtos at SPEC.md. What should I do next?
+/wayfinder I would like to adapt Matt Pocock's AI coding skills, which is availabe at D:\AI\Matt-Pocock-skills, to my scientific research. I've got some rough howtos at SPEC.md. What should I do next?
 
 

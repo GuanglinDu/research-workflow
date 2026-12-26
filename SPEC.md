@@ -80,7 +80,7 @@ research-project/
 ├── HANDOFF.md              # State transferred between sessions
 └── skills/
     ├── grill-research.md
-    ├── ticket-runner.md
+    ├── run-ticket.md
     └── two-axis-audit.md
 ```
 
